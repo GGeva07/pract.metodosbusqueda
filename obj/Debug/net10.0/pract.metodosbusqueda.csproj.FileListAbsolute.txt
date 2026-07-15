@@ -1,0 +1,14 @@
+/home/eva/pract.metodosbusqueda/bin/Debug/net10.0/pract.metodosbusqueda
+/home/eva/pract.metodosbusqueda/bin/Debug/net10.0/pract.metodosbusqueda.deps.json
+/home/eva/pract.metodosbusqueda/bin/Debug/net10.0/pract.metodosbusqueda.runtimeconfig.json
+/home/eva/pract.metodosbusqueda/bin/Debug/net10.0/pract.metodosbusqueda.dll
+/home/eva/pract.metodosbusqueda/bin/Debug/net10.0/pract.metodosbusqueda.pdb
+/home/eva/pract.metodosbusqueda/obj/Debug/net10.0/pract.metodosbusqueda.GeneratedMSBuildEditorConfig.editorconfig
+/home/eva/pract.metodosbusqueda/obj/Debug/net10.0/pract.metodosbusqueda.AssemblyInfoInputs.cache
+/home/eva/pract.metodosbusqueda/obj/Debug/net10.0/pract.metodosbusqueda.AssemblyInfo.cs
+/home/eva/pract.metodosbusqueda/obj/Debug/net10.0/pract.metodosbusqueda.csproj.CoreCompileInputs.cache
+/home/eva/pract.metodosbusqueda/obj/Debug/net10.0/pract.metodosbusqueda.dll
+/home/eva/pract.metodosbusqueda/obj/Debug/net10.0/refint/pract.metodosbusqueda.dll
+/home/eva/pract.metodosbusqueda/obj/Debug/net10.0/pract.metodosbusqueda.pdb
+/home/eva/pract.metodosbusqueda/obj/Debug/net10.0/pract.metodosbusqueda.genruntimeconfig.cache
+/home/eva/pract.metodosbusqueda/obj/Debug/net10.0/ref/pract.metodosbusqueda.dll
